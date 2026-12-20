@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Haykal</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="nav">
+            <a class="logo" href="index.html">haykal<span>.</span></a>
+            <nav>
+                <a class="on" href="index.html">About</a>
+                <a href="#contact">Say hello</a>
+                <a href="ViewProfilesServlet">Profiles</a>
+                <a href="guestbook.jsp">Guestbook</a>
+            </nav>
+        </header>
+
+        <main class="wrap">
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Hi, I'm <mark>Haykal</mark>.</h1>
+                    <p class="lead">I'm a Computer Science student at Universiti Teknologi MARA (UiTM). I love developing, especially when it means solving a problem, because I enjoy a good challenge. When I'm not coding, I spend my time enjoying music, drawing or playing games.</p>
+                    <a class="btn" href="#contact"><i class="bi bi-chat-dots"></i> Say hello</a>
+                </div>
+
+                <figure class="polaroid">
+                    <img src="images/me.jpg" alt="Photo of Haykal">
+                    <figcaption>that's me!</figcaption>
+                </figure>
+            </section>
+
+            <section class="card index-card">
+                <h2>About Me</h2>
+                <table class="facts">
+                    <tr><td><i class="bi bi-person"></i> Name</td><td>Mohamad Haykal Hakimi bin Suyanto</td></tr>
+                    <tr><td><i class="bi bi-credit-card-2-front"></i> Student ID</td><td>2026906537</td></tr>
+                    <tr><td><i class="bi bi-mortarboard"></i> Program</td><td>Computer Science</td></tr>
+                    <tr><td><i class="bi bi-building"></i> University</td><td>Universiti Teknologi MARA (UiTM)</td></tr>
+                    <tr><td><i class="bi bi-envelope"></i> Email</td><td><a href="mailto:haykalhakimi00@gmail.com">haykalhakimi00@gmail.com</a></td></tr>
+                    <tr>
+                        <td><i class="bi bi-heart"></i> Hobbies</td>
+                        <td>
+                            <span class="tag">Coding</span>
+                            <span class="tag">Drawing</span>
+                            <span class="tag">Gaming</span>
+                            <span class="tag">Music</span>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="contact" class="split">
+                <div>
+                    <h2>Say hello</h2>
+                    <p class="muted">Tell me a bit about yourself. Your profile will be saved and shown on the Profiles page. If we like the same hobby, I will tell you.</p>
+                </div>
+
+                <form class="card form" action="ContactServlet" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" maxlength="100" required>
+
+                    <div class="row">
+                        <div>
+                            <label for="studentId">Student ID</label>
+                            <input type="text" id="studentId" name="studentId" placeholder="10 digits" maxlength="10" required>
+                        </div>
+                        <div>
+                            <label for="program">Program</label>
+                            <input type="text" id="program" name="program" placeholder="e.g. CDCS230" maxlength="50" required>
+                        </div>
+                    </div>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" maxlength="100" required>
+
+                    <label>Your hobbies</label>
+                    <div class="pills">
+                        <label class="pill"><input type="checkbox" name="hobby" value="Coding"><span>Coding</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Drawing"><span>Drawing</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Gaming"><span>Gaming</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Reading"><span>Reading</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Football"><span>Football</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Music"><span>Music</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Badminton"><span>Badminton</span></label>
+                        <label class="pill"><input type="checkbox" name="hobby" value="Travelling"><span>Travelling</span></label>
+                    </div>
+
+                    <label for="intro">Short self-introduction</label>
+                    <textarea id="intro" name="intro" rows="4" maxlength="1000" required></textarea>
+
+                    <button class="btn" type="submit"><i class="bi bi-send"></i> Send</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="foot">CSC584 Individual Assignment 2 &middot; 2026906537</footer>
+    </body>
+</html>
